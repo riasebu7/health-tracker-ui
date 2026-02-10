@@ -1,0 +1,41 @@
+/* src/components/Navbar.css */
+.active{
+    background-color: #1d4ed8;
+
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2184e7;
+  color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 4px rgba(16, 4, 237, 0.2);
+  position: sticky;
+  top:0;
+}
+
+.navbar-title {
+  font-size: 1.5rem;
+  margin: 1rem;
+  font-weight: bold;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.navbar-links li a:not(.active):hover {
+  background-color: #06090b;
+}
